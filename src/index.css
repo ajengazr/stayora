@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stayora: #003B5C;
+  --color-stayora-light: #004d7a;
+  --color-stayora-dark: #002a42;
+}
+
+/* Force dark mode to use class strategy (selector) instead of media query */
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply bg-white text-[#003B5C] min-h-screen transition-colors duration-300;
+  }
+  
+  :root.dark body {
+    @apply bg-[#003B5C] text-white;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+  }
+  .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+  }
+
+  /* Global Page Transition */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.4s ease-in-out forwards;
+  }
+}

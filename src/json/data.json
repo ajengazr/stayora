@@ -1,0 +1,1354 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Medan",
+      "slug": "medan",
+      "image": "https://jomblangcavetour.com/storage/app/uploads/public/5da/a96/f06/5daa96f0611e8921231638.jpg",
+      "landmark": "Danau Toba",
+      "description": "Medan, ibukota Sumatera Utara, adalah gerbang utama menuju keajaiban alam Danau Toba. Kota ini terkenal dengan keanekaragaman kuliner yang luar biasa, mulai dari Bika Ambon hingga Durian Ucok yang legendaris. Selain itu, Medan memiliki sejarah multikultural yang kaya, terlihat dari bangunan bersejarah seperti Istana Maimun dan Masjid Raya Al-Mashun. Jelajahi keindahan alam sekitar dan nikmati keramahan penduduk lokal yang hangat.",
+      "description_en": "Medan, the capital of North Sumatra, is the main gateway to the natural wonder of Lake Toba. The city is famous for its extraordinary culinary diversity, ranging from Bika Ambon to the legendary Ucok Durian. Additionally, Medan boasts a rich multicultural history, evident in historical buildings like Maimun Palace and the Great Mosque of Al-Mashun. Explore the surrounding natural beauty and enjoy the warm hospitality of the locals.",
+      "hotels": [
+        {
+          "id": 101,
+          "name": "JW Marriott Hotel Medan",
+          "image": "https://images.trvl-media.com/lodging/3000000/2430000/2428400/2428310/cbe440b1.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 1500000,
+          "rating": 5,
+          "address": "Jl. Putri Hijau No. 10, Medan",
+          "description": "Luxury hotel with panoramic views of Medan city.",
+          "longDescription": "JW Marriott Hotel Medan menghadirkan kemewahan dengan pemandangan panorama kota Medan yang memukau. Hotel bintang 5 ini menawarkan akomodasi mewah dengan fasilitas kelas dunia. Setiap kamar dirancang dengan elegan dan dilengkapi dengan teknologi modern untuk kenyamanan maksimal. Nikmati hidangan lezat di berbagai restoran, bersantai di kolam renang rooftop, atau manjakan diri dengan perawatan spa premium. Lokasi strategis di pusat kota memudahkan akses ke berbagai destinasi wisata dan pusat bisnis Medan.",
+          "facilities": ["Pool", "Spa", "Gym", "Restaurant"],
+          "popularFacilities": [
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Pusat kebugaran", "icon": "gym" },
+            { "name": "Parkir pribadi", "icon": "parking" },
+            { "name": "Kamar bebas rokok", "icon": "nosmoking" },
+            { "name": "Antar-jemput bandara", "icon": "shuttle" },
+            { "name": "Spa & pusat kesehatan", "icon": "pool" },
+            { "name": "Bar", "icon": "bar" },
+            { "name": "Sarapan hebat", "icon": "breakfast" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Merdeka Walk", "distance": "500 m" },
+              { "name": "Sun Plaza", "distance": "1 km" },
+              { "name": "Istana Maimun", "distance": "2 km" },
+              { "name": "Tjong A Fie Mansion", "distance": "2,5 km" },
+              { "name": "Masjid Raya Al-Mashun", "distance": "2,8 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Tip Top Restaurant", "distance": "300 m" },
+              { "name": "Restoran · Garuda Restaurant", "distance": "800 m" },
+              { "name": "Restoran · Durian Ucok", "distance": "1,2 km" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Stasiun Medan", "distance": "1,5 km" },
+              { "name": "Kereta · Stasiun Medan Pasar", "distance": "2 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Internasional Kualanamu", "distance": "25 km" },
+              { "name": "Bandara Soewondo", "distance": "8 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah akomodasi menyajikan sarapan?", "answer": "Ya, tersedia sarapan buffet internasional premium setiap pagi dengan berbagai pilihan menu." },
+            { "question": "Apakah ada tempat parkir?", "answer": "Ya, tersedia parkir pribadi gratis dengan layanan valet." },
+            { "question": "Apakah ada restoran?", "answer": "Ya, hotel memiliki 3 restoran yang menyajikan masakan Asia, Barat, dan lokal." },
+            { "question": "Apakah ada layanan shuttle bandara?", "answer": "Ya, layanan antar-jemput bandara tersedia dengan biaya tambahan." },
+            { "question": "Apakah kolam renangnya buka?", "answer": "Ya, kolam renang rooftop buka setiap hari dari pukul 06:00 hingga 22:00." }
+          ],
+          "roomTypes": [
+             { "type": "Standard Room", "bed": "1 Queen Bed", "guests": "2 dewasa", "price": 1500000, "size": "28m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Shower"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Superior Room", "bed": "1 King Bed atau 2 Single Bed", "guests": "2 dewasa", "price": 1950000, "size": "32m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Pemandangan kota", "Ketel listrik"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Deluxe Room", "bed": "1 King Bed", "guests": "2 dewasa, 1 anak", "price": 2700000, "size": "45m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Pemandangan kota", "Minibar", "Sofa"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Suite", "bed": "1 Super King Bed", "guests": "3 dewasa", "price": 3750000, "size": "60m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Ruang tamu", "Bathtub", "Balkon"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Presidential Suite", "bed": "2 King Bed", "guests": "4 dewasa", "price": 7500000, "size": "100m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Dapur kecil", "Jacuzzi", "Layanan Butler", "Ruang makan"], "refundPolicy": "Tidak bisa dikembalikan" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 102,
+          "name": "Grand Aston City Hall Medan",
+          "image": "https://q-xx.bstatic.com/xdata/images/hotel/max500/421318067.jpg?k=74b2606cf21e3c8d6894be729ab211dcd7b85cb69a6ddfae5322d9fa1e549ea6&o=",
+          "price": 1200000,
+          "rating": 4,
+          "address": "Jl. Balai Kota No. 1, Medan",
+          "description": "Modern hotel located in the heart of Medan with easy access to shopping areas.",
+          "longDescription": "Grand Aston City Hall Medan menawarkan pengalaman menginap yang mewah di jantung kota Medan. Dengan lokasi strategis di seberang Merdeka Walk, hotel ini memudahkan akses ke berbagai pusat perbelanjaan dan kuliner. Kamar-kamar yang luas dan modern dilengkapi dengan fasilitas lengkap. Nikmati kolam renang outdoor yang indah, pusat kebugaran, dan berbagai pilihan tempat bersantap di dalam hotel.",
+          "facilities": ["Pool", "Restaurant", "WiFi", "Conference Room"],
+          "popularFacilities": [
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Restoran", "icon": "coffee" },
+            { "name": "Pusat kebugaran", "icon": "gym" },
+            { "name": "Layanan kamar 24 jam", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Merdeka Walk", "distance": "100 m" },
+              { "name": "Centre Point Mall", "distance": "1 km" },
+              { "name": "Istana Maimun", "distance": "2,5 km" },
+              { "name": "Masjid Raya", "distance": "3 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Sate Padang Ajo Ramon", "distance": "200 m" },
+              { "name": "Restoran · Mie Aceh Titi Bobrok", "distance": "500 m" },
+              { "name": "Restoran · Sop Kambing Haji Nurdin", "distance": "800 m" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Stasiun Kereta Medan", "distance": "500 m" },
+              { "name": "Kereta · Terminal Amplas", "distance": "5 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Internasional Kualanamu", "distance": "27 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah tersedia WiFi gratis?", "answer": "Ya, WiFi gratis tersedia di seluruh area hotel." },
+            { "question": "Apakah ada kolam renang?", "answer": "Ya, kami memiliki kolam renang outdoor yang luas." },
+            { "question": "Jam berapa waktu check-in?", "answer": "Waktu check-in mulai pukul 14:00 dan check-out pukul 12:00." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 1200000, "size": "35m²" },
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1400000, "size": "38m²" },
+             { "type": "Executive Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1600000, "size": "42m²" },
+             { "type": "Aston Suite", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 2800000, "size": "60m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 103,
+          "name": "Hotel Santika Premiere Dyandra",
+          "image": "https://s-light.tiket.photos/t/01E25EBZS3W0FY9GTG6C42E1SE/t_htl-dskt/tix-hotel/images-web/2020/10/31/82885dc6-366b-4116-b11b-5af2b0977d20-1604157941086-e5af07fa3d3ae5da6376940073355c20.jpg",
+          "price": 850000,
+          "rating": 4,
+          "address": "Jl. Kapten Maulana Lubis No.7, Medan",
+          "description": "Comfortable hotel with traditional Medan hospitality and modern amenities.",
+          "longDescription": "Hotel Santika Premiere Dyandra Hotel & Convention Medan adalah hotel bintang 4 yang menggabungkan tradisi lokal dengan sentuhan modern. Memiliki fasilitas konvensi terbesar di kota, hotel ini menjadi pilihan utama untuk pebisnis maupun wisatawan. Nikmati keramahan khas Indonesia dan kenyamanan kamar yang dirancang dengan elegan.",
+          "facilities": ["Pool", "Restaurant", "Meeting Room", "Free Parking"],
+          "popularFacilities": [
+            { "name": "Kolam renang", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Restoran Benteng", "icon": "coffee" },
+            { "name": "Parkir gratis", "icon": "parking" },
+            { "name": "Spa", "icon": "pool" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Sun Plaza", "distance": "1 km" },
+              { "name": "Kuil Shri Mariamman", "distance": "1,5 km" },
+              { "name": "Istana Maimun", "distance": "3 km" },
+              { "name": "Tjong A Fie Mansion", "distance": "3,5 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Rumah Makan Nelayan", "distance": "400 m" },
+              { "name": "Restoran · Bika Ambon Zulaikha", "distance": "1 km" },
+              { "name": "Restoran · Durian Ucok", "distance": "2 km" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Stasiun Medan", "distance": "2 km" },
+              { "name": "Kereta · Terminal Pinang Baris", "distance": "3,5 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Internasional Kualanamu", "distance": "23 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah sarapan sudah termasuk?", "answer": "Tergantung paket kamar yang Anda pilih, sebagian besar sudah termasuk sarapan buffet." },
+            { "question": "Apakah ada fasilitas meeting?", "answer": "Ya, kami memiliki convention center yang sangat luas." }
+          ],
+          "roomTypes": [
+             { "type": "Standard Room", "bed": "1 Queen Bed", "guests": "2 dewasa", "price": 850000, "size": "28m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Shower"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Superior Room", "bed": "1 King Bed atau 2 Single Bed", "guests": "2 dewasa", "price": 1105000, "size": "32m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Pemandangan kota", "Ketel listrik"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Deluxe Room", "bed": "1 King Bed", "guests": "2 dewasa, 1 anak", "price": 1530000, "size": "45m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Pemandangan kota", "Minibar", "Sofa"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Suite", "bed": "1 Super King Bed", "guests": "3 dewasa", "price": 2125000, "size": "60m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Ruang tamu", "Bathtub", "Balkon"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Presidential Suite", "bed": "2 King Bed", "guests": "4 dewasa", "price": 4250000, "size": "100m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Dapur kecil", "Jacuzzi", "Layanan Butler", "Ruang makan"], "refundPolicy": "Tidak bisa dikembalikan" }
+          ],
+          "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bali",
+      "slug": "bali",
+      "image": "https://cdn.bafageh.com/blogs/thumbnails/816432_bali-indonesia-2.jpg",
+      "landmark": "Nusa Penida",
+      "description": "Bali, yang dikenal sebagai Pulau Dewata, adalah destinasi wisata paling ikonik di Indonesia. Dari pantai berpasir putih di Kuta hingga sawah terasering yang hijau di Ubud, Bali menawarkan pengalaman yang tak terlupakan bagi setiap wisatawan. Nikmati keindahan matahari terbenam di Pura Tanah Lot, jelajahi kehidupan malam yang semarak di Seminyak, atau temukan ketenangan spiritual di berbagai pura sakral. Bali juga merupakan surga bagi pecinta selancar dan penyelam.",
+      "description_en": "Bali, known as the Island of the Gods, is Indonesia's most iconic tourist destination. From white sandy beaches in Kuta to lush green terraced rice fields in Ubud, Bali offers unforgettable experiences for every traveler. Enjoy beautiful sunsets at Tanah Lot Temple, explore the vibrant nightlife in Seminyak, or find spiritual tranquility in various sacred temples. Bali is also a paradise for surfers and divers.",
+      "hotels": [
+        {
+          "id": 201,
+          "name": "The Kayon Jungle Resort",
+          "image": "https://s-light.tiket.photos/t/01E25EBZS3W0FY9GTG6C42E1SE/t_htl-dskt/tix-hotel/images-web/2021/03/12/5c9a29fb-0be5-4a7c-a042-4157bc0b7651-1615557218129-2ed70911fc94e996c1a7a7081ff17cbb.jpg",
+          "price": 3500000,
+          "rating": 5,
+          "address": "Banjar Bresela, Payangan, Ubud, Bali",
+          "description": "Luxury resort in the heart of Ubud jungle with stunning valley views.",
+          "longDescription": "The Kayon Jungle Resort adalah resort mewah yang terletak di jantung hutan Ubud dengan pemandangan lembah yang menakjubkan. Setiap vila dirancang dengan perpaduan sempurna antara arsitektur tradisional Bali dan kemewahan modern. Rasakan ketenangan total sambil menikmati kolam renang infinity dengan latar belakang pemandangan hijau yang memukau. Resort ini juga menawarkan pengalaman kuliner kelas dunia, spa holistik, dan berbagai aktivitas budaya Bali. Lokasi yang tenang namun tetap dekat dengan pusat Ubud menjadikan ini tempat sempurna untuk relaksasi dan eksplorasi.",
+          "facilities": ["Pool", "Spa", "Restaurant", "WiFi", "Gym"],
+          "popularFacilities": [
+            { "name": "Kolam renang infinity", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Spa & pusat kesehatan", "icon": "pool" },
+            { "name": "Restoran dengan pemandangan", "icon": "coffee" },
+            { "name": "Kamar bebas rokok", "icon": "nosmoking" },
+            { "name": "Antar-jemput bandara", "icon": "shuttle" },
+            { "name": "Yoga classes", "icon": "gym" },
+            { "name": "Bar", "icon": "bar" },
+            { "name": "Sarapan premium", "icon": "breakfast" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Tegalalang Rice Terrace", "distance": "3 km" },
+              { "name": "Ubud Monkey Forest", "distance": "5 km" },
+              { "name": "Ubud Palace", "distance": "6 km" },
+              { "name": "Ubud Art Market", "distance": "6,5 km" },
+              { "name": "Tirta Empul Temple", "distance": "8 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Locavore Restaurant", "distance": "5,5 km" },
+              { "name": "Restoran · Cafe Pomegranate", "distance": "6 km" },
+              { "name": "Restoran · Bebek Bengil", "distance": "6,5 km" }
+            ],
+            "nature": [
+              { "name": "Hutan · Campuhan Ridge Walk", "distance": "5 km" },
+              { "name": "Air terjun · Tegenungan Waterfall", "distance": "12 km" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Ubud Center", "distance": "6 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Internasional Ngurah Rai", "distance": "35 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah akomodasi menyajikan sarapan?", "answer": "Ya, tersedia sarapan ala carte premium dengan menu lokal dan internasional." },
+            { "question": "Apakah ada tempat parkir?", "answer": "Ya, tersedia parkir pribadi gratis di lokasi." },
+            { "question": "Apakah ada kelas yoga?", "answer": "Ya, tersedia kelas yoga gratis setiap pagi dengan instruktur profesional." },
+            { "question": "Apakah ada layanan shuttle?", "answer": "Ya, layanan antar-jemput ke Ubud center dan bandara tersedia dengan biaya tambahan." },
+            { "question": "Apakah cocok untuk bulan madu?", "answer": "Sangat cocok! Kami menawarkan paket romantis dengan dinner private dan spa couple." }
+          ],
+          "roomTypes": [
+             { "type": "Standard Room", "bed": "1 Queen Bed", "guests": "2 dewasa", "price": 3500000, "size": "28m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Shower"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Superior Room", "bed": "1 King Bed atau 2 Single Bed", "guests": "2 dewasa", "price": 4550000, "size": "32m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Pemandangan kota", "Ketel listrik"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Deluxe Room", "bed": "1 King Bed", "guests": "2 dewasa, 1 anak", "price": 6300000, "size": "45m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Pemandangan kota", "Minibar", "Sofa"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Suite", "bed": "1 Super King Bed", "guests": "3 dewasa", "price": 8750000, "size": "60m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Ruang tamu", "Bathtub", "Balkon"], "refundPolicy": "Tidak bisa dikembalikan" },
+             { "type": "Presidential Suite", "bed": "2 King Bed", "guests": "4 dewasa", "price": 17500000, "size": "100m²", "facilities": ["AC", "WiFi gratis", "TV layar datar", "Kamar mandi pribadi", "Dapur kecil", "Jacuzzi", "Layanan Butler", "Ruang makan"], "refundPolicy": "Tidak bisa dikembalikan" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 202,
+          "name": "Padma Resort Legian",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1FGCvIUfFRWad-9zVHiXJazhM9yab8zFQUw&s",
+          "price": 2500000,
+          "rating": 5,
+          "address": "Jl. Padma No. 1, Legian, Bali",
+          "description": "Five-star beachfront resort steps away from Legian Beach.",
+          "longDescription": "Padma Resort Legian adalah oase bintang lima yang terletak tepat di tepi Pantai Legian yang ikonik. Dikelilingi oleh taman tropis yang rimbun dan kolam renang laguna yang indah, resort ini menawarkan pelarian sempurna dari keramaian namun tetap dekat dengan pusat perbelanjaan dan hiburan. Nikmati fasilitas kelas dunia termasuk Kids Club, berbagai restoran tematik, dan spa yang menenangkan.",
+          "facilities": ["Pool", "Kids Club", "Bar", "Beach Access"],
+          "popularFacilities": [
+            { "name": "Kolam renang laguna", "icon": "pool" },
+            { "name": "Akses langsung pantai", "icon": "pool" },
+            { "name": "Kids Club", "icon": "family" },
+            { "name": "Bar tepi kolam", "icon": "bar" },
+            { "name": "WiFi gratis", "icon": "wifi" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Pantai Legian", "distance": "0 m" },
+              { "name": "Beachwalk Shopping Center", "distance": "1 km" },
+              { "name": "Seminyak Square", "distance": "3 km" },
+              { "name": "Tanah Lot Temple", "distance": "18 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Warung Mak Beng", "distance": "800 m" },
+              { "name": "Restoran · Naughty Nuri's", "distance": "2 km" },
+              { "name": "Restoran · Made's Warung", "distance": "2,5 km" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Kuta Center", "distance": "2 km" },
+              { "name": "Kereta · Denpasar", "distance": "8 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Internasional Ngurah Rai", "distance": "6 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah cocok untuk keluarga?", "answer": "Ya, kami memiliki fasilitas lengkap untuk keluarga termasuk kolam anak dan Kids Club." },
+            { "question": "Apakah dekat dengan pantai?", "answer": "Ya, resort ini memiliki akses langsung ke Pantai Legian." }
+          ],
+          "roomTypes": [
+             { "type": "Deluxe Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 2500000, "size": "38m²" },
+             { "type": "Deluxe Lagoon View", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 2800000, "size": "38m²" },
+             { "type": "Lagoon Access Room", "bed": "King Bed", "guests": "2 dewasa", "price": 3200000, "size": "42m²" },
+             { "type": "Garden Club Chalet", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 3800000, "size": "50m²" },
+             { "type": "Family Suite", "bed": "2 King Beds", "guests": "2 dewasa + 2 anak", "price": 4500000, "size": "65m²" }
+          ],
+          "reviews": []
+        },
+        {
+            "id": 203,
+            "name": "Hard Rock Hotel Bali",
+            "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9",
+            "price": 1800000,
+            "rating": 4,
+            "address": "Jalan Pantai Kuta, Banjar Pande Mas, Kuta, Bali",
+            "description": "Music-inspired hotel with the largest free-form pool in Bali.",
+            "longDescription": "Hard Rock Hotel Bali adalah hotel bertema musik pertama di Asia yang terletak di jantung Kuta. Dikenal dengan kolam renang bentuk bebas terbesar di Bali, hotel ini adalah destinasi liburan yang energik dan menyenangkan. Nikmati live music setiap malam, memorabilia artis legendaris, dan fasilitas rekaman di kamar. Sangat cocok untuk keluarga dan pecinta musik yang mencari pengalaman menginap yang berbeda.",
+            "facilities": ["Pool", "Live Music", "Kids Suite", "Gym"],
+            "popularFacilities": [
+              { "name": "Kolam renang raksasa", "icon": "pool" },
+              { "name": "Live Music", "icon": "bar" },
+              { "name": "Roxity Kids Club", "icon": "family" },
+              { "name": "Rock Spa", "icon": "pool" },
+              { "name": "Pusat kebugaran", "icon": "gym" }
+            ],
+            "nearbyPlaces": {
+              "attractions": [
+                { "name": "Pantai Kuta", "distance": "100 m" },
+                { "name": "Beachwalk Mall", "distance": "200 m" },
+                { "name": "Waterbom Bali", "distance": "1 km" },
+                { "name": "Discovery Shopping Mall", "distance": "1,5 km" }
+              ],
+              "restaurants": [
+                { "name": "Restoran · Made's Warung", "distance": "300 m" },
+                { "name": "Restoran · Poppies Restaurant", "distance": "400 m" },
+                { "name": "Restoran · Hard Rock Cafe", "distance": "50 m" }
+              ],
+              "transportation": [
+                { "name": "Kereta · Kuta Center", "distance": "500 m" }
+              ],
+              "airports": [
+                { "name": "Bandara Internasional Ngurah Rai", "distance": "4 km" }
+              ]
+            },
+            "faqs": [
+              { "question": "Apakah ada hiburan malam?", "answer": "Ya, Centerstage kami menampilkan live band setiap malam." },
+              { "question": "Apakah kolam renangnya bagus?", "answer": "Kami memiliki kolam renang terbesar di Bali dengan pasir pantai buatan." }
+            ],
+            "roomTypes": [
+             { "type": "Deluxe Room", "bed": "2 Queen Beds", "guests": "2 dewasa + 2 anak", "price": 1800000, "size": "32m²" },
+             { "type": "Deluxe Premium", "bed": "King/Twin Bed", "guests": "2 dewasa + 2 anak", "price": 2200000, "size": "32m²" },
+             { "type": "Loft Room", "bed": "3 Queen Beds", "guests": "2 dewasa + 4 anak", "price": 2500000, "size": "64m²" },
+             { "type": "Rock Royalty Level", "bed": "King Bed", "guests": "2 dewasa", "price": 2800000, "size": "32m²" },
+             { "type": "Luxury Kids Suite", "bed": "1 King + 1 Bunk Bed", "guests": "2 dewasa + 2 anak", "price": 3500000, "size": "64m²" },
+             { "type": "King Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 4000000, "size": "128m²" }
+          ],
+            "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Bandung",
+      "slug": "bandung",
+      "image": "https://www.wandernesia.com/wp-content/uploads/2019/02/Kawah-Putih-Tour-Bandung-2-1024x768.jpg",
+      "landmark": "Kawah Putih",
+      "description": "Bandung, atau sering disebut Paris van Java, adalah kota yang dikelilingi oleh pegunungan dan perkebunan teh yang sejuk. Kota ini merupakan pusat kreativitas, mode, dan kuliner di Jawa Barat. Kunjungi Kawah Putih yang memukau, berbelanja di factory outlet terkenal, atau nikmati arsitektur Art Deco yang bersejarah. Suasana Bandung yang romantis dan udaranya yang segar menjadikannya destinasi liburan favorit di akhir pekan.",
+      "description_en": "Bandung, often called Paris van Java, is a city surrounded by cool mountains and tea plantations. It is the center of creativity, fashion, and culinary delights in West Java. Visit the stunning Kawah Putih, shop at famous factory outlets, or enjoy historic Art Deco architecture. Bandung's romantic atmosphere and fresh air make it a favorite weekend getaway destination.",
+      "hotels": [
+        {
+          "id": 301,
+          "name": "The Trans Luxury Hotel",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTZhnTZyeD0ratkNcvwYAFphULATyrrUshzA&s",
+          "price": 1800000,
+          "rating": 5,
+          "address": "Jl. Gatot Subroto No.289, Bandung",
+          "description": "Iconic luxury hotel in Bandung integrated with Trans Studio Mall.",
+          "longDescription": "Terletak di Bandung, The Trans Luxury Hotel menawarkan kolam renang infinity yang dipanaskan menghadap pemandangan hijau yang subur dan area kesehatan. Hotel ini menyediakan meja depan 24 jam dan akses WiFi gratis di seluruh area hotel. Didekorasi dengan warna-warna netral, kamar-kamar ber-AC di sini dilengkapi dengan TV layar datar pintar, area tempat duduk dan fasilitas setrika. Lengkap dengan minibar, kamar juga dilengkapi dengan kulkas dan meja kerja. Kamar mandi dilengkapi dengan pengering rambut, bathtub atau shower, dan perlengkapan mandi gratis. The Trans Luxury Hotel memiliki fasilitas pertemuan/perjamuan serta pusat bisnis. Layanan concierge dapat membantu penyimpanan bagasi. Layanan sewa mobil dan antar-jemput bandara juga dapat diatur dengan biaya tambahan. Fasilitas lain yang ditawarkan termasuk layanan binatu, dry cleaning dan layanan setrika dengan biaya tambahan. Hidangan lokal dan internasional dapat dinikmati di restoran di tempat, dan makanan Cina juga dapat dinikmati di Trans Studio Bandung Mall yang terintegrasi langsung dengan hotel.",
+          "facilities": ["Pool", "Mall Access", "Spa", "Convention Center"],
+          "popularFacilities": [
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Kamar keluarga", "icon": "family" },
+            { "name": "Parkir pribadi", "icon": "parking" },
+            { "name": "Kamar bebas rokok", "icon": "nosmoking" },
+            { "name": "Antar-jemput bandara", "icon": "shuttle" },
+            { "name": "Pusat kebugaran", "icon": "gym" },
+            { "name": "Bar", "icon": "bar" },
+            { "name": "Pembuat teh/kopi di semua kamar", "icon": "coffee" },
+            { "name": "Sarapan hebat", "icon": "breakfast" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Trans Studio Mall", "distance": "0 m" },
+              { "name": "Trans Studio Bandung", "distance": "100 m" },
+              { "name": "Cihampelas Walk", "distance": "2,5 km" },
+              { "name": "Gedung Sate", "distance": "3 km" },
+              { "name": "Braga Street", "distance": "4 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · The Valley Bistro Cafe", "distance": "100 m" },
+              { "name": "Restoran · Sudirman Street Food", "distance": "1 km" },
+              { "name": "Restoran · Bumbu Desa", "distance": "2 km" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Stasiun Bandung", "distance": "4,5 km" },
+              { "name": "Kereta · Terminal Leuwi Panjang", "distance": "8 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Husein Sastranegara", "distance": "5 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah akomodasi menyajikan sarapan?", "answer": "Ya, tersedia sarapan buffet internasional setiap pagi dengan rating tinggi dari tamu." },
+            { "question": "Apakah ada tempat parkir?", "answer": "Ya, tersedia parkir pribadi gratis di lokasi hotel." },
+            { "question": "Apakah ada restoran?", "answer": "Ya, hotel ini memiliki beberapa pilihan restoran yang menyajikan masakan lokal dan internasional." },
+            { "question": "Apakah ada layanan shuttle bandara?", "answer": "Ya, layanan antar-jemput bandara tersedia dengan biaya tambahan. Harap menghubungi hotel untuk reservasi." },
+            { "question": "Apakah spanya buka?", "answer": "Ya, spa beroperasi setiap hari dengan berbagai pilihan treatment relaksasi." },
+            { "question": "Apakah saya bisa membawa hewan peliharaan?", "answer": "Maaf, hotel ini tidak mengizinkan hewan peliharaan." },
+            { "question": "Apakah ada kamar dengan kamar mandi pribadi?", "answer": "Ya, semua kamar dilengkapi dengan kamar mandi pribadi modern dengan amenities lengkap." },
+            { "question": "Seperti apakah kebijakan WiFi-nya?", "answer": "WiFi gratis tersedia di seluruh area hotel dengan kecepatan tinggi." },
+            { "question": "Apakah kolam renangnya buka?", "answer": "Ya, kolam renang infinity yang dipanaskan buka setiap hari dari pukul 06:00 hingga 22:00." },
+            { "question": "Kapan waktu check-in dan check-out?", "answer": "Check-in mulai pukul 14:00 dan check-out hingga pukul 12:00." }
+          ],
+          "roomTypes": [
+             { "type": "Premier Room", "bed": "King/Twin Bed", "guests": "2 dewasa + 1 anak", "price": 1800000, "size": "40m²" },
+             { "type": "Premier Club", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 2500000, "size": "40m²" },
+             { "type": "Celebrity Suite", "bed": "King Bed", "guests": "2 dewasa + 2 anak", "price": 4500000, "size": "95m²" },
+             { "type": "Presidential Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 15000000, "size": "200m²" }
+          ],
+          "reviews": []
+        },
+        {
+            "id": 302,
+            "name": "Padma Hotel Bandung",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfxaQT5bbEEAz5Gb5062riyG4Anc8sCTwnmg&s",
+            "price": 2200000,
+            "rating": 5,
+            "address": "Jl. Ranca Bentang No.56-58, Ciumbuleuit, Bandung",
+            "description": "Mountain view hotel with heated infinity pool.",
+            "longDescription": "Padma Hotel Bandung adalah resort pegunungan mewah yang menawarkan pemandangan spektakuler dari ketinggian. Dikelilingi oleh udara sejuk pegunungan dan pemandangan hijau, hotel ini memiliki kolam renang infinity berpemanas yang terkenal dengan sunset view-nya. Nikmati berbagai aktivitas outdoor seperti adventure park, trekking, atau yoga di alam terbuka. Restaurant hotel menyajikan masakan Sunda autentik dan internasional dengan bahan-bahan segar lokal. Sempurna untuk family getaway atau romantic escape.",
+            "facilities": ["Heated Pool", "Adventure Park", "Restaurant", "Yoga"],
+            "popularFacilities": [
+              { "name": "Kolam renang berpemanas", "icon": "pool" },
+              { "name": "WiFi gratis", "icon": "wifi" },
+              { "name": "Adventure park", "icon": "gym" },
+              { "name": "Kamar keluarga", "icon": "family" },
+              { "name": "Parkir pribadi", "icon": "parking" },
+              { "name": "Kamar bebas rokok", "icon": "nosmoking" },
+              { "name": "Restaurant & bar", "icon": "bar" },
+              { "name": "Sarapan luar biasa", "icon": "breakfast" }
+            ],
+            "nearbyPlaces": {
+            "attractions": [
+              { "name": "Farmhouse Lembang", "distance": "5 km" },
+              { "name": "Floating Market", "distance": "6 km" },
+              { "name": "Tangkuban Perahu", "distance": "15 km" },
+              { "name": "Kawah Putih", "distance": "30 km" },
+              { "name": "Hutan · Dusun Bambu", "distance": "7 km" },
+              { "name": "Hutan · Pine Forest Lembang", "distance": "10 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · The Peak Resort Dining", "distance": "200 m" },
+              { "name": "Restoran · Lereng Anteng", "distance": "3 km" },
+              { "name": "Restoran · Sapu Lidi Resort", "distance": "4 km" }
+            ],
+            "transportation": [
+              { "name": "Kereta · Lembang Center", "distance": "5 km" },
+              { "name": "Kereta · Terminal Lembang", "distance": "6 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Husein Sastranegara", "distance": "18 km" }
+            ]
+          },
+            "faqs": [
+              { "question": "Apakah akomodasi menyajikan sarapan?", "answer": "Ya, tersedia sarapan buffet dengan pemandangan pegunungan yang indah." },
+              { "question": "Apakah cocok untuk anak-anak?", "answer": "Sangat cocok! Kami memiliki adventure park, kids pool, dan kids club." },
+              { "question": "Apakah ada tempat parkir?", "answer": "Ya, tersedia parkir gratis yang luas." },
+              { "question": "Apakah kolam renang dipanaskan?", "answer": "Ya, kolam renang infinity kami dipanaskan dan buka 24 jam." },
+              { "question": "Apakah dekat dengan objek wisata?", "answer": "Ya, dekat dengan Lembang, Tangkuban Perahu, dan berbagai wisata Bandung Utara." }
+            ],
+            "roomTypes": [
+             { "type": "Deluxe Room", "bed": "King/Twin Bed", "guests": "2 dewasa", "price": 2200000, "size": "28m²" },
+             { "type": "Deluxe Balcony", "bed": "King Bed", "guests": "2 dewasa", "price": 2600000, "size": "28m²" },
+             { "type": "Premier Room", "bed": "King Bed", "guests": "2 dewasa", "price": 2900000, "size": "33m²" },
+             { "type": "Hillside Studio", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 3100000, "size": "35m²" },
+             { "type": "Gallery Suite", "bed": "King Bed", "guests": "2 dewasa + 2 anak", "price": 4500000, "size": "56m²" }
+          ],
+            "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Papua",
+      "slug": "papua",
+      "image": "https://www.aca.co.id/cmsprd/uploads/C_Tempat-Wisata-Alam-di-Papua%201524415000.jpg",
+      "landmark": "Raja Ampat",
+      "description": "Papua adalah surga tersembunyi di ujung timur Indonesia, menawarkan keindahan alam yang belum terjamah dan budaya yang unik. Raja Ampat, kepulauan di Papua Barat, dikenal sebagai salah satu lokasi penyelaman terbaik di dunia dengan keanekaragaman hayati laut yang tak tertandingi. Selain laut, Papua juga memiliki pegunungan megah, lembah hijau, dan tradisi suku-suku asli yang kaya. Ini adalah destinasi impian bagi para petualang sejati.",
+      "description_en": "Papua is a hidden paradise at the eastern tip of Indonesia, offering untouched natural beauty and unique culture. Raja Ampat, an archipelago in West Papua, is known as one of the best diving spots in the world with unparalleled marine biodiversity. Besides the sea, Papua also boasts majestic mountains, green valleys, and rich indigenous traditions. It is a dream destination for true adventurers.",
+      "hotels": [
+         {
+          "id": 401,
+          "name": "Raja Ampat Dive Lodge",
+          "image": "https://images.trvl-media.com/lodging/30000000/29350000/29340700/29340603/b48fd5c5.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 4500000,
+          "rating": 4,
+          "address": "Pulau Mansuar, Raja Ampat",
+          "description": "Eco-resort located right on the beach with direct access to diving spots.",
+          "longDescription": "Raja Ampat Dive Lodge adalah tempat peristirahatan sempurna di tengah surga Raja Ampat. Terletak di Pulau Mansuar, lodge ini menawarkan akses instan ke situs-situs diving kelas dunia. Nikmati keindahan matahari terbenam dari dermaga pribadi dan rasakan ketenangan alam yang sesungguhnya. Bungalow kayu yang nyaman menyatu dengan alam, memberikan pengalaman menginap yang autentik.",
+          "facilities": ["Dive Center", "Beachfront", "Restaurant"],
+          "popularFacilities": [
+            { "name": "Dive Center", "icon": "pool" },
+            { "name": "Pantai Pribadi", "icon": "pool" },
+            { "name": "Restoran Tepi Pantai", "icon": "coffee" },
+            { "name": "WiFi di area umum", "icon": "wifi" },
+            { "name": "Jemputan Boat", "icon": "shuttle" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Manta Sandy", "distance": "2 km" },
+              { "name": "Arborek Village", "distance": "5 km" },
+              { "name": "Piaynemo", "distance": "15 km" },
+              { "name": "Wayag Islands", "distance": "30 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Dive Lodge Restaurant", "distance": "0 km" },
+              { "name": "Restoran · Arborek Seafood", "distance": "5 km" }
+            ],
+            "transportation": [
+              { "name": "Perahu · Dermaga Pulau Mansuar", "distance": "0 km" },
+              { "name": "Perahu · Waisai Ferry Port", "distance": "20 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Marinda", "distance": "45 km" },
+              { "name": "Bandara Domine Eduard Osok", "distance": "80 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada listrik 24 jam?", "answer": "Ya, kami memiliki generator untuk listrik 24 jam." },
+            { "question": "Apakah menyediakan paket diving?", "answer": "Ya, kami adalah dive resort dengan instruktur bersertifikat." }
+          ],
+          "roomTypes": [
+             { "type": "Garden Cottage", "bed": "King Bed", "guests": "2 dewasa", "price": 4000000, "size": "35m²" },
+             { "type": "Beach Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 4500000, "size": "40m²" },
+             { "type": "Deluxe Beachfront", "bed": "King Bed", "guests": "2 dewasa", "price": 5000000, "size": "45m²" },
+             { "type": "Family Villa", "bed": "2 King Beds", "guests": "4 dewasa", "price": 7500000, "size": "80m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 402,
+          "name": "Swiss-Belhotel Papua",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171024758.jpg?k=48092f1f002fc2717f82da7d8888dbeba60813685364719d805e37c5cf9f1ee0&o=",
+          "price": 1300000,
+          "rating": 4,
+          "address": "Jl. Pasifik Permai, Jayapura",
+          "description": "International standard hotel with beautiful ocean views and modern facilities.",
+          "longDescription": "Swiss-Belhotel Papua adalah hotel modern bintang 4 di Jayapura dengan pemandangan Teluk Humboldt yang mempesona. Terletak di pusat bisnis dan hiburan, hotel ini menawarkan kenyamanan standar internasional. Ideal untuk pelancong bisnis maupun wisatawan yang ingin menjelajahi Jayapura.",
+          "facilities": ["Pool", "Restaurant", "Gym", "WiFi", "Meeting Room"],
+          "popularFacilities": [
+            { "name": "Kolam renang", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Pusat kebugaran", "icon": "gym" },
+            { "name": "Restoran", "icon": "coffee" },
+            { "name": "Meeting Room", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Jayapura City Centre", "distance": "1 km" },
+              { "name": "Pantai Base G", "distance": "5 km" },
+              { "name": "Danau Sentani", "distance": "25 km" },
+              { "name": "Jembatan Merah Youtefa", "distance": "8 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Rumah Laut", "distance": "2 km" },
+              { "name": "Restoran · B-One Restaurant", "distance": "3 km" }
+            ],
+            "transportation": [
+              { "name": "Pelabuhan Jayapura", "distance": "2 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Sentani", "distance": "30 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada WiFi?", "answer": "Ya, WiFi gratis tersedia di semua kamar dan area umum." },
+            { "question": "Apakah ada layanan antar-jemput bandara?", "answer": "Ya, tersedia dengan biaya tambahan." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 1300000, "size": "32m²" },
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1500000, "size": "36m²" },
+             { "type": "Deluxe Ocean View", "bed": "King Bed", "guests": "2 dewasa", "price": 1800000, "size": "38m²" },
+             { "type": "Grand Deluxe", "bed": "King Bed", "guests": "2 dewasa", "price": 2200000, "size": "45m²" },
+             { "type": "Presidential Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 4000000, "size": "90m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 403,
+          "name": "Papua Paradise Eco Resort",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaUA75MbOxpTl0SfUwrF-sJx7gpx4XQxcmeg&s",
+          "price": 5500000,
+          "rating": 5,
+          "address": "Pulau Birie, Raja Ampat",
+          "description": "Exclusive eco-resort offering luxury villas over pristine waters with world-class diving.",
+          "longDescription": "Papua Paradise Eco Resort membawa Anda kembali ke alam dengan kemewahan yang bersahaja. Bungalow di atas air menawarkan pemandangan laut yang jernih dan akses langsung ke terumbu karang yang indah. Nikmati kedamaian pulau terpencil dengan layanan bintang lima. Resort ini berkomitmen pada pelestarian lingkungan dan pemberdayaan masyarakat lokal.",
+          "facilities": ["Dive Center", "Water Sports", "Restaurant", "Spa", "Private Beach"],
+          "popularFacilities": [
+            { "name": "Water Villa", "icon": "pool" },
+            { "name": "PADI Dive Center", "icon": "pool" },
+            { "name": "Spa", "icon": "pool" },
+            { "name": "Restoran prasmanan", "icon": "coffee" },
+            { "name": "Observasi burung", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "House Reef", "distance": "0 km" },
+              { "name": "Fam Islands", "distance": "10 km" },
+              { "name": "The Passage", "distance": "12 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · The Seaview Restaurant", "distance": "0 km" }
+            ],
+            "transportation": [
+              { "name": "Perahu · Resort Jetty", "distance": "0 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Marinda", "distance": "40 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada AC?", "answer": "Kamar dirancang dengan ventilasi alami yang sejuk, tanpa AC untuk alasan ekologis." },
+            { "question": "Apakah makanan halal?", "answer": "Kami menyajikan berbagai menu termasuk pilihan halal dan vegetarian." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Water Cottage", "bed": "King Bed", "guests": "2 dewasa", "price": 5500000, "size": "45m²" },
+             { "type": "Deluxe Water Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 6500000, "size": "55m²" },
+             { "type": "Grand Beach Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 7500000, "size": "70m²" },
+             { "type": "Royal Overwater Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 9000000, "size": "85m²" }
+          ],
+          "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Yogyakarta",
+      "slug": "yogyakarta",
+      "image": "https://bengkuluekspress.disway.id/upload/e35e65abf53ad34b7373ffd2ea9858f5.png",
+      "landmark": "Candi Borobudur",
+      "description": "Yogyakarta, pusat kebudayaan Jawa, adalah kota yang memadukan tradisi kuno dengan kehidupan modern yang dinamis. Rumah bagi Keraton Yogyakarta yang megah dan dekat dengan candi-candi legendaris seperti Borobudur dan Prambanan. Malioboro menawarkan pengalaman berbelanja dan kuliner lesehan yang tak terlupakan. Suasana kota yang ramah dan artistik menjadikan Yogyakarta destinasi yang selalu dirindukan.",
+      "description_en": "Yogyakarta, the center of Javanese culture, is a city that blends ancient traditions with dynamic modern life. Home to the majestic Yogyakarta Palace and close to legendary temples like Borobudur and Prambanan. Malioboro offers unforgettable shopping and street food experiences. The friendly and artistic atmosphere makes Yogyakarta a destination that is always missed.",
+      "hotels": [
+        {
+          "id": 501,
+          "name": "Plataran Borobudur",
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/63/3f/d3/plataran-heritage-borobudur.jpg?w=900&h=500&s=1",
+          "price": 4000000,
+          "rating": 5,
+          "address": "Dusun Tanjungan, Borobudur, Magelang",
+          "description": "Resort overlooking Borobudur Temple with traditional Javanese architecture.",
+          "longDescription": "Plataran Borobudur Resort & Spa menawarkan pengalaman magis dengan pemandangan Candi Borobudur yang megah. Dikelilingi oleh hutan jati yang rimbun dan perbukitan Menoreh, resort ini adalah tempat perlindungan yang tenang. Nikmati arsitektur Jawa yang elegan, vila pribadi dengan kolam renang, dan kuliner istimewa. Sempurna untuk relaksasi dan meresapi budaya Jawa.",
+          "facilities": ["Pool", "Spa", "Cultural Activities", "Fine Dining"],
+          "popularFacilities": [
+            { "name": "Private Pool", "icon": "pool" },
+            { "name": "Padma Spa", "icon": "pool" },
+            { "name": "Patio Restaurant", "icon": "coffee" },
+            { "name": "Yoga Deck", "icon": "gym" },
+            { "name": "WiFi gratis", "icon": "wifi" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Candi Borobudur", "distance": "1 km" },
+              { "name": "Punthuk Setumbu", "distance": "3 km" },
+              { "name": "Candi Pawon", "distance": "2 km" },
+              { "name": "Gereja Ayam", "distance": "4 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Patio Venue", "distance": "0 km" },
+              { "name": "Restoran · Enam Langit", "distance": "5 km" }
+            ],
+            "transportation": [
+              { "name": "Terminal Borobudur", "distance": "2 km" }
+            ],
+            "airports": [
+              { "name": "Bandara YIA", "distance": "45 km" },
+              { "name": "Bandara Adisutjipto", "distance": "40 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah bisa melihat sunrise Borobudur?", "answer": "Ya, kami menawarkan akses eksklusif untuk melihat sunrise." },
+            { "question": "Apakah ada aktivitas untuk anak?", "answer": "Ya, kami memiliki program mini zoo dan aktivitas membatik." }
+          ],
+          "roomTypes": [
+             { "type": "Garden Plunge Pool Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 4000000, "size": "80m²" },
+             { "type": "Executive Pool Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 5000000, "size": "90m²" },
+             { "type": "Borobudur View Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 6000000, "size": "100m²" },
+             { "type": "Grand Spa Pool Villa", "bed": "King Bed", "guests": "2 dewasa", "price": 7500000, "size": "120m²" }
+          ],
+          "reviews": []
+        },
+        {
+            "id": 502,
+            "name": "Hyatt Regency Yogyakarta",
+            "image": "https://images.trvl-media.com/lodging/1000000/70000/68600/68600/05969aca.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+            "price": 1200000,
+            "rating": 5,
+            "address": "Jl. Palagan Tentara Pelajar, Yogyakarta",
+            "description": "Hotel with a golf course and tropical gardens.",
+            "longDescription": "Hyatt Regency Yogyakarta adalah hotel bintang 5 yang terletak di taman tropis seluas 22 hektar. Hotel ini menawarkan lapangan golf 9 lubang, kolam renang bertingkat yang indah, dan pemandangan Gunung Merapi. Kamar-kamar yang nyaman dan fasilitas rekreasi yang lengkap menjadikannya pilihan ideal untuk liburan keluarga.",
+            "facilities": ["Golf Course", "Pool", "Garden", "Tennis"],
+            "popularFacilities": [
+              { "name": "Lapangan Golf", "icon": "gym" },
+              { "name": "Kolam renang laguna", "icon": "pool" },
+              { "name": "Spa", "icon": "pool" },
+              { "name": "Restoran Kemangi", "icon": "coffee" },
+              { "name": "Lapangan Tenis", "icon": "gym" }
+            ],
+            "nearbyPlaces": {
+            "attractions": [
+              { "name": "Monumen Yogya Kembali", "distance": "2 km" },
+              { "name": "Malioboro", "distance": "7 km" },
+              { "name": "Candi Prambanan", "distance": "15 km" },
+              { "name": "Merapi Lava Tour", "distance": "12 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Kemangi Bistro", "distance": "0 km" },
+              { "name": "Restoran · Jejamuran", "distance": "5 km" }
+            ],
+            "transportation": [
+              { "name": "Stasiun Tugu", "distance": "7 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Adisutjipto", "distance": "10 km" },
+              { "name": "Bandara YIA", "distance": "45 km" }
+            ]
+          },
+            "faqs": [
+              { "question": "Apakah ada lapangan golf?", "answer": "Ya, kami memiliki lapangan golf 9 lubang." },
+              { "question": "Apakah kolam renangnya besar?", "answer": "Ya, kami memiliki sistem kolam renang laguna dengan seluncuran air." }
+            ],
+            "roomTypes": [
+             { "type": "Standard Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 1200000, "size": "30m²" },
+             { "type": "Golf View Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1400000, "size": "30m²" },
+             { "type": "Regency Club Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1800000, "size": "30m²" },
+             { "type": "Regency Suite", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 2500000, "size": "60m²" },
+             { "type": "Executive Suite", "bed": "King Bed", "guests": "2 dewasa + 2 anak", "price": 3500000, "size": "80m²" }
+          ],
+            "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Jakarta",
+      "slug": "jakarta",
+      "image": "https://static.wixstatic.com/media/f55b4f_ae301bf96af647fea1632da5918cde05~mv2.png/v1/fill/w_568,h_374,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f55b4f_ae301bf96af647fea1632da5918cde05~mv2.png",
+      "landmark": "Monas",
+      "description": "Jakarta, ibukota Indonesia, adalah kota metropolitan yang tak pernah tidur. Pusat pemerintahan, bisnis, dan hiburan ini menawarkan segalanya, mulai dari pusat perbelanjaan mewah hingga museum bersejarah di Kota Tua. Nikmati pemandangan cakrawala kota dari rooftop bar, jelajahi ragam kuliner nusantara, atau kunjungi Monumen Nasional (Monas) yang ikonik. Jakarta adalah tempat bertemunya berbagai budaya dari seluruh Indonesia.",
+      "hotels": [
+        {
+          "id": 601,
+          "name": "The Ritz-Carlton Jakarta Pacific Place",
+          "image": "https://images.trvl-media.com/lodging/2000000/1820000/1813700/1813629/eef6c30b.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 3500000,
+          "rating": 5,
+          "address": "Jl. Jend. Sudirman Kav. 52-53, Jakarta Selatan",
+          "description": "Luxury hotel in the heart of Jakarta with exceptional service and elegant rooms.",
+          "longDescription": "The Ritz-Carlton Jakarta, Pacific Place menawarkan kemewahan tertinggi di Kawasan Pusat Bisnis Sudirman. Hotel ini memiliki kamar tamu dan suite yang luas, serta Club Lounge eksklusif. Tamu dapat menikmati akses langsung ke Pacific Place Mall dan pemandangan kota yang spektakuler. Layanan legendaris Ritz-Carlton menjamin pengalaman menginap yang tak terlupakan.",
+          "facilities": ["Pool", "Spa", "Gym", "Fine Dining", "Executive Lounge"],
+          "popularFacilities": [
+            { "name": "Club Lounge", "icon": "bar" },
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "Spa", "icon": "pool" },
+            { "name": "Akses Mall", "icon": "family" },
+            { "name": "Pusat kebugaran", "icon": "gym" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Pacific Place Mall", "distance": "0 km" },
+              { "name": "GBK Senayan", "distance": "1 km" },
+              { "name": "SCBD", "distance": "0.5 km" },
+              { "name": "KidZania Jakarta", "distance": "0.1 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · PASOLA", "distance": "0 km" },
+              { "name": "Restoran · Cork&Screw", "distance": "0.2 km" },
+              { "name": "Restoran · Osteria GIA", "distance": "0.2 km" }
+            ],
+            "transportation": [
+              { "name": "MRT Istora Mandiri", "distance": "0.5 km" },
+              { "name": "Halte Transjakarta Polda Metro", "distance": "0.6 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Soekarno-Hatta", "distance": "25 km" },
+              { "name": "Bandara Halim Perdanakusuma", "distance": "12 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada akses lounge?", "answer": "Ya, tamu kamar tertentu mendapatkan akses ke Club Lounge dengan makanan dan minuman gratis." },
+            { "question": "Apakah ada ruang meeting?", "answer": "Ya, kami memiliki ballroom terbesar di Asia." }
+          ],
+          "roomTypes": [
+             { "type": "Deluxe Grand", "bed": "King/Twin Bed", "guests": "2 dewasa", "price": 3500000, "size": "68m²" },
+             { "type": "Mayfair Suite", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 4800000, "size": "95m²" },
+             { "type": "Club Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 5500000, "size": "75m²" },
+             { "type": "Ritz-Carlton Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 12000000, "size": "120m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 602,
+          "name": "Hotel Indonesia Kempinski",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC9_jvrlYvEpdb5hSilvoqAhwd1e2e9gSwLA&s",
+          "price": 2800000,
+          "rating": 5,
+          "address": "Jl. M.H. Thamrin No.1, Jakarta Pusat",
+          "description": "Iconic hotel at the center of Jakarta with a rich history and modern luxury.",
+          "longDescription": "Hotel Indonesia Kempinski Jakarta adalah landmark bersejarah dan hotel bintang 5 pertama di Indonesia. Terletak di Bundaran HI yang ikonik, hotel ini menawarkan kemewahan Eropa yang dipadukan dengan keramahan Indonesia. Nikmati belanja kelas dunia di Grand Indonesia yang terhubung langsung, atau bersantai di kolam renang rooftop dengan pemandangan kota.",
+          "facilities": ["Pool", "Spa", "Multiple Restaurants", "Bar", "Shopping Access"],
+          "popularFacilities": [
+            { "name": "Rooftop Pool", "icon": "pool" },
+            { "name": "Kempinski The Spa", "icon": "pool" },
+            { "name": "Signatures Restaurant", "icon": "coffee" },
+            { "name": "Paulaner Brauhaus", "icon": "bar" },
+            { "name": "Akses Grand Indonesia", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Grand Indonesia", "distance": "0 km" },
+              { "name": "Plaza Indonesia", "distance": "0.2 km" },
+              { "name": "Monas", "distance": "2 km" },
+              { "name": "Sarinah", "distance": "1 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Signatures", "distance": "0 km" },
+              { "name": "Restoran · Seribu Rasa", "distance": "0.5 km" }
+            ],
+            "transportation": [
+              { "name": "MRT Bundaran HI", "distance": "0.1 km" },
+              { "name": "Halte Transjakarta Tosari", "distance": "0.3 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Soekarno-Hatta", "distance": "28 km" },
+              { "name": "Bandara Halim Perdanakusuma", "distance": "15 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah bangunan ini bersejarah?", "answer": "Ya, ini adalah hotel bintang 5 pertama di Indonesia yang diresmikan oleh Presiden Soekarno." },
+            { "question": "Apakah dekat dengan MRT?", "answer": "Ya, stasiun MRT Bundaran HI tepat di depan hotel." }
+          ],
+          "roomTypes": [
+             { "type": "Grand Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 2800000, "size": "42m²" },
+             { "type": "Salon Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 3800000, "size": "58m²" },
+             { "type": "Executive Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 4500000, "size": "68m²" },
+             { "type": "Presidential Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 15000000, "size": "200m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 603,
+          "name": "Raffles Jakarta",
+          "image": "https://aw-d.tripcdn.com/images/0205x120008n3pqknE11E.jpg",
+          "price": 4200000,
+          "rating": 5,
+          "address": "Ciputra World 1, Jl. Prof. Dr. Satrio Kav. 3-5, Jakarta Selatan",
+          "description": "Ultra-luxury all-suite hotel with panoramic city views and personalized butler service.",
+          "longDescription": "Raffles Jakarta adalah oase seni dan kemewahan di Kuningan. Hotel ini terinspirasi oleh karya seniman Hendra Gunawan, menawarkan suite yang luas dan layanan butler legendaris. Nikmati teh sore di The Writers Bar atau perawatan di Raffles Spa. Terhubung dengan Lotte Shopping Avenue untuk kenyamanan berbelanja Anda.",
+          "facilities": ["Butler Service", "Rooftop Pool", "Spa", "Fine Dining", "Bar"],
+          "popularFacilities": [
+            { "name": "Layanan Butler 24 Jam", "icon": "family" },
+            { "name": "Raffles Spa", "icon": "pool" },
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "Arts Café", "icon": "coffee" },
+            { "name": "The Writers Bar", "icon": "bar" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Lotte Shopping Avenue", "distance": "0 km" },
+              { "name": "Mega Kuningan", "distance": "1 km" },
+              { "name": "Kota Kasablanka", "distance": "3 km" },
+              { "name": "Kuningan City", "distance": "1.5 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Arts Café", "distance": "0 km" },
+              { "name": "Restoran · Loewy", "distance": "1.5 km" },
+              { "name": "Restoran · E&O", "distance": "1.5 km" }
+            ],
+            "transportation": [
+              { "name": "MRT Bendungan Hilir", "distance": "2 km" },
+              { "name": "Halte Transjakarta Karet Kuningan", "distance": "1 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Soekarno-Hatta", "distance": "30 km" },
+              { "name": "Bandara Halim Perdanakusuma", "distance": "10 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada layanan butler?", "answer": "Ya, layanan Raffles Butler tersedia 24 jam untuk semua tamu." },
+            { "question": "Apakah ada kolam renang?", "answer": "Ya, kolam renang outdoor yang indah dengan kursi berjemur." }
+          ],
+          "roomTypes": [
+             { "type": "Raffles Room", "bed": "King Bed", "guests": "2 dewasa", "price": 4200000, "size": "55m²" },
+             { "type": "Raffles Garden View", "bed": "King Bed", "guests": "2 dewasa", "price": 4800000, "size": "60m²" },
+             { "type": "Raffles Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 7000000, "size": "95m²" },
+             { "type": "Gallery Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 9500000, "size": "135m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 604,
+          "name": "Fairmont Jakarta",
+          "image": "https://images.trvl-media.com/lodging/10000000/9300000/9296600/9296574/63370f62.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 2500000,
+          "rating": 5,
+          "address": "Jl. Asia Afrika No.8, Jakarta Pusat",
+          "description": "Modern luxury hotel with contemporary design and excellent dining options.",
+          "longDescription": "Fairmont Jakarta menawarkan kenyamanan tak tertandingi di kawasan Senayan. Terhubung langsung dengan Plaza Senayan dan perkantoran Sentral Senayan, hotel ini sangat ideal untuk bisnis dan liburan. Kamar-kamar yang luas menawarkan pemandangan lapangan golf atau cakrawala kota. Nikmati ragam kuliner di Spectrum atau pemandangan malam di K22 Bar.",
+          "facilities": ["Pool", "Spa", "Gym", "Restaurants", "Event Venues"],
+          "popularFacilities": [
+            { "name": "Willow Stream Spa", "icon": "pool" },
+            { "name": "Spectrum Restaurant", "icon": "coffee" },
+            { "name": "Kolam renang", "icon": "pool" },
+            { "name": "Pusat kebugaran", "icon": "gym" },
+            { "name": "Akses Plaza Senayan", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Plaza Senayan", "distance": "0 km" },
+              { "name": "Senayan City", "distance": "0.5 km" },
+              { "name": "GBK", "distance": "0.5 km" },
+              { "name": "Hutan Kota GBK", "distance": "0.8 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Spectrum", "distance": "0 km" },
+              { "name": "Restoran · Union", "distance": "0.1 km" }
+            ],
+            "transportation": [
+              { "name": "MRT Senayan", "distance": "1 km" },
+              { "name": "Halte Transjakarta Senayan", "distance": "0.8 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Soekarno-Hatta", "distance": "25 km" },
+              { "name": "Bandara Halim Perdanakusuma", "distance": "14 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah dekat dengan mall?", "answer": "Ya, terhubung langsung dengan Plaza Senayan melalui terowongan bawah tanah." },
+            { "question": "Apakah ada bar?", "answer": "Ya, kami memiliki Bar on G dan K22 Bar di rooftop." }
+          ],
+          "roomTypes": [
+             { "type": "Fairmont Room", "bed": "King Bed", "guests": "2 dewasa", "price": 2500000, "size": "40m²" },
+             { "type": "Deluxe View Room", "bed": "King Bed", "guests": "2 dewasa", "price": 2800000, "size": "49m²" },
+             { "type": "Fairmont Gold Room", "bed": "King Bed", "guests": "2 dewasa", "price": 3200000, "size": "40m²" },
+             { "type": "Fairmont Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 5000000, "size": "118m²" }
+          ],
+          "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Surabaya",
+      "slug": "surabaya",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBAPs95lkw_NO3srfLucoGvfa0XStBp-mwOg&s",
+      "landmark": "Jembatan Suramadu",
+      "description": "Surabaya, Kota Pahlawan, adalah kota terbesar kedua di Indonesia yang menawarkan perpaduan menarik antara sejarah perjuangan dan modernitas. Kunjungi Jembatan Suramadu yang megah, jelajahi kawasan kota tua yang penuh dengan bangunan kolonial, atau nikmati kuliner khas seperti Rawon dan Rujak Cingur. Surabaya juga merupakan pusat bisnis yang penting dan gerbang menuju Gunung Bromo.",
+      "hotels": [
+        {
+          "id": 701,
+          "name": "Shangri-La Surabaya",
+          "image": "https://images.trvl-media.com/lodging/1000000/10000/9100/9013/df4db9aa.jpg?impolicy=fcrop&w=1200&h=800&quality=medium",
+          "price": 2200000,
+          "rating": 5,
+          "address": "Jl. Mayjen Sungkono No.120, Surabaya",
+          "description": "Premium hotel with exceptional hospitality and world-class facilities.",
+          "longDescription": "Shangri-La Surabaya menawarkan oase kemewahan di Surabaya Barat. Dikelilingi oleh taman tropis yang rimbun dan kolam renang yang indah, hotel ini menyediakan tempat perlindungan yang tenang dari hiruk pikuk kota. Nikmati layanan pemenang penghargaan, kamar-kamar elegan, dan berbagai pilihan restoran internasional.",
+          "facilities": ["Pool", "Spa", "Fitness Center", "Restaurant", "Bar"],
+          "popularFacilities": [
+            { "name": "Kolam renang tropis", "icon": "pool" },
+            { "name": "Lapangan tenis", "icon": "gym" },
+            { "name": "Chi, The Spa", "icon": "pool" },
+            { "name": "Jamoo Restaurant", "icon": "coffee" },
+            { "name": "WiFi gratis", "icon": "wifi" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Ciputra World Mall", "distance": "1 km" },
+              { "name": "Pakuwon Mall", "distance": "5 km" },
+              { "name": "Surabaya Zoo", "distance": "3 km" },
+              { "name": "Taman Bungkul", "distance": "3.5 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Jamoo", "distance": "0 km" },
+              { "name": "Restoran · Layar Seafood", "distance": "2 km" },
+              { "name": "Restoran · Rawon Setan", "distance": "5 km" }
+            ],
+            "transportation": [
+              { "name": "Stasiun Gubeng", "distance": "6 km" },
+              { "name": "Gerbang Tol Satelit", "distance": "1 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Juanda", "distance": "20 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah cocok untuk keluarga?", "answer": "Ya, kami memiliki kolam anak dan area bermain." },
+            { "question": "Apakah ada restoran Jepang?", "answer": "Ya, Nishimura Restaurant menyajikan masakan Jepang otentik." }
+          ],
+          "roomTypes": [
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 2200000, "size": "38m²" },
+             { "type": "Horizon Club Room", "bed": "King Bed", "guests": "2 dewasa", "price": 3000000, "size": "38m²" },
+             { "type": "Specialty Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 5000000, "size": "80m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 702,
+          "name": "JW Marriott Hotel Surabaya",
+          "image": "https://images.trvl-media.com/lodging/1000000/900000/895900/895837/ca7eb98c.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 1800000,
+          "rating": 5,
+          "address": "Jl. Embong Malang No.85-89, Surabaya",
+          "description": "Luxury hotel in downtown Surabaya with elegant design and superior comfort.",
+          "longDescription": "JW Marriott Hotel Surabaya adalah simbol kemewahan di pusat kota Surabaya. Menawarkan kamar-kamar yang luas dengan pemandangan kota, hotel ini adalah pilihan tepat untuk bisnis dan liburan. Fasilitas lengkap termasuk kolam renang outdoor, pusat kebugaran 24 jam, dan 5 restoran pemenang penghargaan.",
+          "facilities": ["Pool", "Spa", "Gym", "Restaurant", "Executive Lounge"],
+          "popularFacilities": [
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "Health Club", "icon": "gym" },
+            { "name": "Pavilion Restaurant", "icon": "coffee" },
+            { "name": "Layanan Limusin", "icon": "shuttle" },
+            { "name": "WiFi gratis", "icon": "wifi" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Tunjungan Plaza", "distance": "0.5 km" },
+              { "name": "Monumen Kapal Selam", "distance": "2 km" },
+              { "name": "House of Sampoerna", "distance": "4 km" },
+              { "name": "Jembatan Suramadu", "distance": "10 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Pavilion Restaurant", "distance": "0 km" },
+              { "name": "Restoran · Rawon Setan", "distance": "0.2 km" },
+              { "name": "Restoran · Zangrandi Ice Cream", "distance": "1 km" }
+            ],
+            "transportation": [
+              { "name": "Stasiun Gubeng", "distance": "3 km" },
+              { "name": "Stasiun Pasar Turi", "distance": "2 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Juanda", "distance": "20 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah di pusat kota?", "answer": "Ya, kami berada di jantung kawasan bisnis dan belanja Surabaya." },
+            { "question": "Apakah ada kue?", "answer": "Ya, Deli Shop kami menawarkan berbagai kue dan roti segar." }
+          ],
+          "roomTypes": [
+             { "type": "Deluxe Room", "bed": "King/Twin Bed", "guests": "2 dewasa", "price": 1800000, "size": "42m²" },
+             { "type": "Premium Deluxe", "bed": "King/Twin Bed", "guests": "2 dewasa", "price": 2100000, "size": "42m²" },
+             { "type": "Studio Suite", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 2800000, "size": "60m²" },
+             { "type": "Executive Suite", "bed": "King Bed", "guests": "2 dewasa + 2 anak", "price": 3500000, "size": "85m²" },
+             { "type": "Chairman Suite", "bed": "King Bed", "guests": "4 dewasa", "price": 8500000, "size": "150m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 703,
+          "name": "Pullman Surabaya City Centre",
+          "image": "https://kfmap.asia/storage/thumbs/storage/photos/ID.SRB.HT.P/ID.SRB.HT.Pa.jpg",
+          "price": 1400000,
+          "rating": 4,
+          "address": "Jl. Raya Gubeng No.54, Surabaya",
+          "description": "Contemporary hotel with modern amenities and excellent location.",
+          "longDescription": "Pullman Surabaya City Centre menawarkan gaya kosmopolitan dan konektivitas modern. Terletak dekat dengan pusat pemerintahan dan bisnis, hotel ini ideal untuk pelancong modern. Kamar-kamar yang chic dan fungsional dilengkapi dengan teknologi terkini. Bersantai di kolam renang atau nikmati koktail di bar.",
+          "facilities": ["Pool", "Restaurant", "Bar", "Meeting Rooms", "WiFi"],
+          "popularFacilities": [
+            { "name": "Kolam renang", "icon": "pool" },
+            { "name": "Fit Lounge", "icon": "gym" },
+            { "name": "Connectivity Lounge", "icon": "wifi" },
+            { "name": "Restoran", "icon": "coffee" },
+            { "name": "Bar", "icon": "bar" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Tunjungan Plaza", "distance": "1 km" },
+              { "name": "Grand City Mall", "distance": "2 km" },
+              { "name": "Monumen Kapal Selam", "distance": "2.5 km" },
+              { "name": "House of Sampoerna", "distance": "5 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Origami", "distance": "0 km" },
+              { "name": "Restoran · Boncafe", "distance": "1 km" }
+            ],
+            "transportation": [
+              { "name": "Stasiun Gubeng", "distance": "0.5 km" },
+              { "name": "Stasiun Pasar Turi", "distance": "3 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Juanda", "distance": "20 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada WiFi cepat?", "answer": "Ya, kami menyediakan internet berkecepatan tinggi gratis." },
+            { "question": "Apakah ada gym?", "answer": "Ya, Fit Lounge kami buka 24 jam." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 1400000, "size": "32m²" },
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1800000, "size": "38m²" },
+             { "type": "Executive Room", "bed": "King Bed", "guests": "2 dewasa", "price": 2200000, "size": "42m²" },
+             { "type": "Pullman Suite", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 3500000, "size": "64m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 704,
+          "name": "Vasa Hotel Surabaya",
+          "image": "https://images.trvl-media.com/lodging/17000000/16780000/16773600/16773509/510b0cb6.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 950000,
+          "rating": 4,
+          "address": "Jl. Walikota Mustajab No.1-5, Surabaya",
+          "description": "Affordable yet comfortable hotel with friendly service and complete facilities.",
+          "longDescription": "Vasa Hotel Surabaya adalah hotel bintang 5 yang mewah dengan desain modern dan artistik. Terletak di kawasan bisnis Surabaya Barat, hotel ini menawarkan fasilitas premium termasuk kolam renang infinity, restoran spesialisasi, dan ballroom megah. Pilihan tepat untuk kemewahan yang bernilai.",
+          "facilities": ["Pool", "Restaurant", "WiFi", "Meeting Room"],
+          "popularFacilities": [
+            { "name": "Infinity Pool", "icon": "pool" },
+            { "name": "Xiang Fu Hai", "icon": "coffee" },
+            { "name": "Pusat Kebugaran", "icon": "gym" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Helipad", "icon": "shuttle" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Ciputra World", "distance": "2 km" },
+              { "name": "Lenmarc Mall", "distance": "3 km" },
+              { "name": "Pakuwon Mall", "distance": "4 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Xiang Fu Hai", "distance": "0 km" },
+              { "name": "Restoran · Bonne Journe", "distance": "1 km" }
+            ],
+            "transportation": [
+              { "name": "Gerbang Tol Satelit", "distance": "0.5 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Juanda", "distance": "25 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada restoran Chinese?", "answer": "Ya, Xiang Fu Hai menyajikan masakan Kanton yang lezat." },
+            { "question": "Apakah ada kolam renang?", "answer": "Ya, kolam renang infinity dengan pemandangan kota." }
+          ],
+          "roomTypes": [
+             { "type": "Select Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 950000, "size": "28m²" },
+             { "type": "Premium Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1300000, "size": "34m²" },
+             { "type": "Executive Cool Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1800000, "size": "42m²" },
+             { "type": "Glacier Suite", "bed": "King Bed", "guests": "2 dewasa + 1 anak", "price": 3500000, "size": "68m²" },
+             { "type": "Presidential Suite", "bed": "King Bed", "guests": "4 dewasa", "price": 15000000, "size": "200m²" }
+          ],
+          "reviews": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Aceh",
+      "slug": "aceh",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHv5xTDF9Gb49Iy36qKvWJGgzhgFYMOpJbJA&s",
+      "landmark": "Masjid Raya Baiturrahman",
+      "description": "Aceh, dikenal sebagai Serambi Mekkah, adalah provinsi yang kaya akan sejarah dan budaya Islam. Masjid Raya Baiturrahman yang megah menjadi simbol ketahanan dan keindahan arsitektur kota Banda Aceh. Selain wisata religi, Aceh juga menawarkan keindahan alam yang memukau, seperti pantai-pantai di Sabang yang terkenal dengan spot diving kelas dunia. Kopi Gayo yang legendaris juga wajib dicoba bagi para pecinta kopi.",
+      "description_en": "Aceh, known as the Veranda of Mecca, is a province rich in Islamic history and culture. The majestic Baiturrahman Grand Mosque stands as a symbol of resilience and architectural beauty in Banda Aceh. Besides religious tourism, Aceh offers stunning natural beauty, such as the beaches in Sabang famous for world-class diving spots. The legendary Gayo coffee is also a must-try for coffee lovers.",
+      "hotels": [
+        {
+          "id": 801,
+          "name": "Hermes Palace Hotel Banda Aceh",
+          "image": "https://s-light.tiket.photos/t/01E25EBZS3W0FY9GTG6C42E1SE/t_htl-dskt/tix-hotel/images-web/2020/11/01/4b3d87a7-f740-483a-980a-e7ddef37e71e-1604179329891-7d8a2b8395eecc1d53146c3482e70f59.jpg",
+          "price": 1100000,
+          "rating": 4,
+          "address": "Jl. Tgk. Chik Ditiro No.18, Banda Aceh",
+          "description": "Premium hotel with elegant interiors and halal-certified facilities.",
+          "longDescription": "Hermes Palace Hotel adalah hotel bintang 4 premier di Banda Aceh. Menawarkan kenyamanan modern dengan sentuhan keramahan Aceh. Hotel ini memiliki kolam renang outdoor yang besar, pusat kebugaran, dan restoran yang menyajikan masakan internasional dan lokal. Lokasi strategis dekat dengan Masjid Raya Baiturrahman.",
+          "facilities": ["Pool", "Halal Restaurant", "Prayer Room", "WiFi", "Gym"],
+          "popularFacilities": [
+            { "name": "Kolam renang outdoor", "icon": "pool" },
+            { "name": "Restoran Halal", "icon": "coffee" },
+            { "name": "Pusat kebugaran", "icon": "gym" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Layanan antar-jemput", "icon": "shuttle" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Masjid Raya Baiturrahman", "distance": "2 km" },
+              { "name": "Museum Tsunami", "distance": "3 km" },
+              { "name": "Plaza Banda Aceh", "distance": "1 km" },
+              { "name": "PLTD Apung", "distance": "4 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Mie Razali", "distance": "2.5 km" },
+              { "name": "Restoran · Canai Mamak", "distance": "1 km" }
+            ],
+            "transportation": [
+              { "name": "Terminal Batoh", "distance": "3 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Sultan Iskandar Muda", "distance": "10 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah makanan halal?", "answer": "Ya, seluruh makanan dan minuman di hotel kami bersertifikat halal." },
+            { "question": "Apakah ada kolam renang?", "answer": "Ya, tersedia kolam renang outdoor." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 1100000, "size": "30m²" },
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1500000, "size": "35m²" },
+             { "type": "Executive Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 2200000, "size": "55m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 802,
+          "name": "The Pade Hotel",
+          "image": "https://images.trvl-media.com/lodging/3000000/2460000/2453200/2453186/95e9175b.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 850000,
+          "rating": 4,
+          "address": "Jl. Prof. A. Majid Ibrahim, Banda Aceh",
+          "description": "Modern hotel with contemporary design and excellent service.",
+          "longDescription": "The Pade Hotel menawarkan arsitektur bergaya Timur Tengah yang unik dengan kenyamanan modern. Terletak di lingkungan yang tenang di Banda Aceh, hotel ini adalah tempat peristirahatan yang sempurna. Nikmati taman yang asri, kolam renang, dan layanan yang ramah.",
+          "facilities": ["Restaurant", "Meeting Room", "WiFi", "Free Parking"],
+          "popularFacilities": [
+            { "name": "Kolam renang", "icon": "pool" },
+            { "name": "Restoran", "icon": "coffee" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Taman", "icon": "family" },
+            { "name": "Resepsionis 24 jam", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Masjid Raya Baiturrahman", "distance": "4 km" },
+              { "name": "Museum Aceh", "distance": "4.2 km" },
+              { "name": "Taman Sari", "distance": "4.1 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · The Pade Restaurant", "distance": "0 km" },
+              { "name": "Restoran · Mie Razali", "distance": "4.5 km" }
+            ],
+            "transportation": [
+              { "name": "Terminal Batoh", "distance": "5 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Sultan Iskandar Muda", "distance": "12 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah jauh dari bandara?", "answer": "Hanya sekitar 20 menit berkendara dari Bandara Sultan Iskandar Muda." },
+            { "question": "Apakah ada sarapan?", "answer": "Ya, sarapan tersedia setiap pagi." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Room", "bed": "Twin Bed", "guests": "2 dewasa", "price": 850000, "size": "28m²" },
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1100000, "size": "32m²" },
+             { "type": "Junior Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 1500000, "size": "45m²" },
+             { "type": "Executive Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 2000000, "size": "60m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 803,
+          "name": "Grand Permata Hotel Sabang",
+          "image": "https://images.trvl-media.com/lodging/16000000/15740000/15731900/15731803/w598h380x2y0-301a9601.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+          "price": 750000,
+          "rating": 3,
+          "address": "Jl. Perdagangan, Sabang",
+          "description": "Beachfront hotel on Sabang Island with stunning ocean views and diving access.",
+          "longDescription": "Grand Permata Hotel Sabang adalah hotel tepi pantai yang sempurna untuk para pencinta diving dan snorkeling. Terletak di Pulau Sabang yang eksotis, hotel ini menawarkan akses langsung ke pantai dan pemandangan laut yang menakjubkan. Kami bekerja sama dengan dive center profesional untuk mengantarkan Anda menjelajahi keindahan bawah laut Sabang yang terkenal kelas dunia. Setiap kamar dirancang dengan nyaman dan bersih, dilengkapi dengan AC dan WiFi gratis. Restoran kami menyajikan seafood segar dan masakan lokal Aceh yang lezat. Hotel ini adalah base camp ideal untuk eksplorasi Pulau Weh dan spot diving legendaris seperti Batee Tokong dan Rubiah Sea Garden.",
+          "longDescription_en": "Grand Permata Hotel Sabang is the perfect beachfront hotel for diving and snorkeling enthusiasts. Located on the exotic Sabang Island, this hotel offers direct beach access and stunning ocean views. We partner with professional dive centers to guide you through Sabang's world-renowned underwater beauty. Each room is designed for comfort and cleanliness, equipped with AC and free WiFi. Our restaurant serves fresh seafood and delicious local Acehnese cuisine. This hotel is the ideal base camp for exploring Weh Island and legendary dive spots like Batee Tokong and Rubiah Sea Garden.",
+          "facilities": ["Beach Access", "Restaurant", "Dive Center", "WiFi"],
+          "popularFacilities": [
+            { "name": "Akses pantai pribadi", "icon": "pool" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Dive center & rental", "icon": "gym" },
+            { "name": "Restoran seafood", "icon": "coffee" },
+            { "name": "Parkir gratis", "icon": "parking" },
+            { "name": "Kamar bebas rokok", "icon": "nosmoking" },
+            { "name": "Antar-jemput pelabuhan", "icon": "shuttle" },
+            { "name": "Bar pantai", "icon": "bar" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Gapang Beach", "distance": "2 km" },
+              { "name": "Iboih Beach", "distance": "3 km" },
+              { "name": "Rubiah Island", "distance": "4 km" },
+              { "name": "Sabang Fair", "distance": "1 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Permata Restaurant", "distance": "0 km" },
+              { "name": "Restoran · Freddies Santai", "distance": "5 km" }
+            ],
+            "transportation": [
+              { "name": "Pelabuhan Balohan", "distance": "10 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Maimun Saleh", "distance": "6 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah akomodasi menyajikan sarapan?", "answer": "Ya, tersedia sarapan dengan menu lokal Aceh dan internasional." },
+            { "question": "Apakah ada dive center?", "answer": "Ya, kami bekerja sama dengan dive center bersertifikat PADI. Tersedia paket diving dan snorkeling." },
+            { "question": "Bagaimana cara ke Sabang?", "answer": "Dari Banda Aceh, naik ferry dari Pelabuhan Ulee Lheue ke Balohan (2 jam). Kami sediakan shuttle dari pelabuhan." },
+            { "question": "Apakah bisa rental peralatan snorkeling?", "answer": "Ya, tersedia rental mask, snorkel, dan fins dengan harga terjangkau." },
+            { "question": "Spot diving apa yang dekat?", "answer": "Batee Tokong, Rubiah Sea Garden, dan The Canyon bisa diakses dalam 15-30 menit dengan boat." }
+          ],
+          "roomTypes": [
+             { "type": "Standard Room", "bed": "1 single", "guests": "2 dewasa", "price": 750000, "size": "25m²" },
+             { "type": "Standard Twin", "bed": "2 single", "guests": "2 dewasa", "price": 800000, "size": "25m²" },
+             { "type": "Ocean View Room", "bed": "1 super-king", "guests": "2 dewasa + 1 anak", "price": 1000000, "size": "30m²" },
+             { "type": "Deluxe Room", "bed": "1 single atau 2 single", "guests": "2 dewasa + 1 anak", "price": 1200000, "size": "35m²" },
+             { "type": "Deluxe King", "bed": "1 super-king", "guests": "2 dewasa + 2 anak", "price": 1350000, "size": "35m²" },
+             { "type": "Family Room", "bed": "2 single", "guests": "3 dewasa + 1 anak", "price": 1500000, "size": "40m²" },
+             { "type": "Deluxe Ocean View", "bed": "1 super-king", "guests": "2 dewasa + 2 anak", "price": 1800000, "size": "45m²" }
+          ],
+          "reviews": []
+        },
+        {
+          "id": 804,
+          "name": "Hotel Santika Premiere Dyandra Aceh",
+          "image": "https://aw-d.tripcdn.com/images/0585112000kmfsw5m9658.jpg",
+          "price": 950000,
+          "rating": 4,
+          "address": "Jl. Sultan Iskandar Muda No.99, Banda Aceh",
+          "description": "Comfortable hotel with friendly hospitality and modern amenities.",
+          "longDescription": "Hotel Santika Premiere Dyandra Aceh menawarkan kenyamanan dan layanan terbaik. Dengan desain modern yang elegan, hotel ini menyediakan fasilitas lengkap untuk memastikan pengalaman menginap yang menyenangkan.",
+          "facilities": ["Pool", "Restaurant", "Meeting Room", "WiFi"],
+          "popularFacilities": [
+            { "name": "Kolam renang", "icon": "pool" },
+            { "name": "Restoran", "icon": "coffee" },
+            { "name": "WiFi gratis", "icon": "wifi" },
+            { "name": "Ruang rapat", "icon": "family" }
+          ],
+          "nearbyPlaces": {
+            "attractions": [
+              { "name": "Masjid Raya Baiturrahman", "distance": "3 km" },
+              { "name": "Museum Tsunami", "distance": "2.5 km" },
+              { "name": "Taman Sari", "distance": "2.8 km" }
+            ],
+            "restaurants": [
+              { "name": "Restoran · Andaliman", "distance": "0 km" },
+              { "name": "Restoran · Mie Aceh Bardi", "distance": "3 km" }
+            ],
+            "transportation": [
+              { "name": "Terminal Batoh", "distance": "4 km" }
+            ],
+            "airports": [
+              { "name": "Bandara Sultan Iskandar Muda", "distance": "11 km" }
+            ]
+          },
+          "faqs": [
+            { "question": "Apakah ada sarapan?", "answer": "Ya, sarapan tersedia." }
+          ],
+          "roomTypes": [
+             { "type": "Superior Room", "bed": "Twin/King Bed", "guests": "2 dewasa", "price": 950000, "size": "30m²" },
+             { "type": "Deluxe Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1250000, "size": "35m²" },
+             { "type": "Executive Room", "bed": "King Bed", "guests": "2 dewasa", "price": 1600000, "size": "40m²" },
+             { "type": "Premiere Suite", "bed": "King Bed", "guests": "2 dewasa", "price": 2500000, "size": "60m²" }
+          ],
+          "reviews": []
+        }
+      ]
+    }
+  ]
+}
