@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import { useBooking } from '../context/BookingContext';
 import { useNavigate } from 'react-router-dom';
 import { CheckCircle, Home } from 'lucide-react';
@@ -7,7 +7,6 @@ import { motion } from 'framer-motion';
 const ReviewBooking = () => {
   const { bookingDraft, saveBookingDraft } = useBooking();
   const navigate = useNavigate();
-  const hasSaved = useRef(false);
   const draft = bookingDraft || (() => {
     try {
       const saved = sessionStorage.getItem('tempBookingDraft');
@@ -17,44 +16,50 @@ const ReviewBooking = () => {
     }
   })();
 
+  // Stable identity for the booking so repeated effect runs never create duplicates
+  const bookingId = useMemo(() => {
+    if (!draft) return null;
+    return draft.id || `${draft.email}-${draft.hotelId}-${draft.roomType}-${draft.checkInDate}-${draft.checkOutDate}-${draft.bookedAt}`;
+  }, [draft]);
+
   useEffect(() => {
     if (!draft) return;
-    if (hasSaved.current) return;
-    if (draft.status === 'confirmed') {
-        hasSaved.current = true;
+    if (draft.status === 'confirmed') return;
+
+    const ack = (Date.now() + Math.random()).toString(36);
+    const id = draft.id || bookingId;
+
+    try {
+      const existingBookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
+
+      // Never save a booking that already exists (prevents duplicates on refresh/StrictMode)
+      if (id && existingBookings.some(b => b.bookingId === id)) {
+        saveBookingDraft({ ...draft, status: 'confirmed' });
         return;
+      }
+
+      const newBooking = {
+        ...draft,
+        bookingId: id,
+        ack,
+        status: 'confirmed',
+        bookedAt: draft.bookedAt || new Date().toISOString(),
+        email: draft.email
+      };
+
+      existingBookings.push(newBooking);
+      localStorage.setItem('userBookings', JSON.stringify(existingBookings));
+
+      saveBookingDraft({
+        ...draft,
+        id,
+        status: 'confirmed'
+      });
+    } catch (error) {
+      console.error('Error saving booking:', error);
     }
 
-    const saveToHistory = () => {
-        try {
-            const existingBookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
-            
-            const newBooking = {
-                ...draft,
-                status: 'confirmed',
-                bookedAt: new Date().toISOString(),
-                email: draft.email
-            };
-
-            existingBookings.push(newBooking);
-            localStorage.setItem('userBookings', JSON.stringify(existingBookings));
-            
-            hasSaved.current = true;
-
-            if (saveBookingDraft) {
-                saveBookingDraft({
-                    ...draft,
-                    status: 'confirmed'
-                });
-            }
-        } catch (error) {
-            console.error('Error saving booking:', error);
-        }
-    };
-
-    saveToHistory();
-    
-  }, [draft, navigate, saveBookingDraft]);
+  }, [draft, bookingId, saveBookingDraft]);
 
   if (!draft) {
     return (

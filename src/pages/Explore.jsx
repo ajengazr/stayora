@@ -1,14 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useTheme } from '../context/ThemeContext';
 import { MapPin, Star, Filter, Heart, ChevronLeft, ChevronRight } from 'lucide-react';
 import data from '../json/data.json';
 
 const Explore = () => {
-  const { isDarkMode } = useTheme();
   const navigate = useNavigate();
-  const [searchTerm, setSearchTerm] = useState('');
+  const [searchTerm] = useState('');
   const [selectedSort, setSelectedSort] = useState('rating_desc');
   const [selectedCity, setSelectedCity] = useState('Semua');
   const [currentPage, setCurrentPage] = useState(1);

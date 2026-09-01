@@ -1,10 +1,8 @@
 import React, { useState } from 'react';
-import { useTheme } from '../context/ThemeContext';
 import { ChevronDown, ChevronUp, Mail, Phone, MessageCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const Help = () => {
-  const { isDarkMode } = useTheme();
   const [openIndex, setOpenIndex] = useState(null);
 
   const faqs = [

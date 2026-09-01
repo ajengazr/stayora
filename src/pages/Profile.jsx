@@ -5,7 +5,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 const Profile = () => {
-  const { user, logout, updateProfile, deleteAccount } = useAuth();
+  const { user, logout, deleteAccount } = useAuth();
   const navigate = useNavigate();
   const [stats, setStats] = useState({
     favorites: 0,
@@ -96,7 +96,6 @@ const Profile = () => {
           >
             <div className="bg-gradient-to-r from-blue-500 to-purple-600 h-20 relative">
               <button 
-                onClick={() => setIsEditing(!isEditing)}
                 className="absolute top-2 right-2 p-1.5 bg-white/20 hover:bg-white/30 rounded-full text-white transition-colors backdrop-blur-sm"
                 title="Edit Profil"
               >
@@ -264,10 +263,10 @@ const Profile = () => {
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
-    </div>
+    </motion.div>
   );
 };
 

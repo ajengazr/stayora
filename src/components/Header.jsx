@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Search, Globe, Moon, Sun, Menu, X, User, LogOut, ChevronDown } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { useAuth } from '../context/AuthContext';
-import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import data from '../json/data.json';
 
 const Header = () => {
@@ -13,10 +13,8 @@ const Header = () => {
   const [isSearchFocused, setIsSearchFocused] = useState(false);
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
   const navigate = useNavigate();
-  const location = useLocation();
   const [inputValue, setInputValue] = useState('');
 
-  const isHome = location.pathname === '/';
   // Show search bar always (user request)
   const showSearchBar = true;
 
@@ -74,7 +72,7 @@ const Header = () => {
       setCurrentCityIndex((prev) => (prev + 1) % cities.length);
     }, 3000);
     return () => clearInterval(interval);
-  }, []);
+  }, [cities.length]);
 
   // Handle scroll effect
   useEffect(() => {
@@ -106,13 +104,6 @@ const Header = () => {
         console.error('Failed to update user theme preference:', error);
       }
     }
-  };
-
-  const handleSearchClick = () => {
-    setIsSearchFocused(true);
-    setTimeout(() => {
-      inputRef.current?.focus();
-    }, 0);
   };
 
   const [showMobileSearch, setShowMobileSearch] = useState(false);
@@ -237,7 +228,7 @@ const Header = () => {
                   if (user) {
                     navigate('/explore');
                   } else {
-                    setIsLoginOpen(true);
+                    navigate('/login');
                   }
                 }}
                 className="text-sm font-bold hover:text-blue-400 transition-colors bg-transparent border-none cursor-pointer text-[#003B5C] dark:text-blue-400"

@@ -81,26 +81,6 @@ const Home = () => {
     localStorage.setItem('recentSearches', JSON.stringify(combinedSearches));
   };
 
-  const handleRecentSearchClick = (search) => {
-    setDestination(search.destination);
-    setCheckIn(search.checkIn);
-    setCheckOut(search.checkOut);
-    setAdults(parseInt(search.adults) || 1);
-    setChildren(parseInt(search.children) || 0);
-    setRooms(parseInt(search.rooms) || 1);
-    
-    const params = new URLSearchParams({
-      city: search.destination,
-      checkIn: search.checkIn,
-      checkOut: search.checkOut,
-      adults: search.adults,
-      children: search.children,
-      rooms: search.rooms
-    });
-    
-    navigate(`/search-results?${params.toString()}`);
-  };
-
   const getDestinationImage = (destName) => {
      if (!destName) return '';
      const found = data.destinations.find(d => d.name.toLowerCase() === destName.toLowerCase());
@@ -342,18 +322,18 @@ const Home = () => {
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.3,
-        delayChildren: 0.2
+        staggerChildren: 0.08,
+        delayChildren: 0.05
       }
     }
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 50 },
+    hidden: { opacity: 0, y: 30 },
     visible: { 
       opacity: 1, 
       y: 0,
-      transition: { duration: 0.8, ease: "easeOut" }
+      transition: { duration: 0.45, ease: "easeOut" }
     }
   };
 
@@ -367,10 +347,10 @@ const Home = () => {
             selectedThumbnail === index && (
               <motion.div
                 key={dest.id}
-                initial={{ opacity: 0, scale: 1.1 }}
+                initial={{ opacity: 0, scale: 1.05 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0 }}
-                transition={{ duration: 1.5, ease: "easeOut" }}
+                transition={{ duration: 0.6, ease: "easeOut" }}
                 className="absolute inset-0 bg-cover bg-center"
                 style={{ backgroundImage: `url('${dest.image}')` }}
               >
@@ -385,7 +365,7 @@ const Home = () => {
           <motion.h1 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
+            transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
             className="text-2xl sm:text-3xl md:text-5xl font-bold mb-3 md:mb-4 drop-shadow-lg leading-tight"
           >
             Jelajahi Indonesia, Temukan Tempat Menginapmu.
@@ -393,7 +373,7 @@ const Home = () => {
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.7, ease: "easeOut" }}
+            transition={{ duration: 0.5, delay: 0.35, ease: "easeOut" }}
             className="text-sm sm:text-base md:text-lg max-w-2xl opacity-90 drop-shadow-md px-2"
           >
             Rasakan cara baru menjelajah destinasi wisata Indonesia dengan eksplorasi visual dan pemesanan hotel yang mudah, cepat, dan terpercaya.
@@ -404,13 +384,12 @@ const Home = () => {
         <motion.div 
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 1, ease: "easeOut" }}
+          transition={{ duration: 0.5, delay: 0.4, ease: "easeOut" }}
           className="absolute bottom-32 left-0 right-0 z-20 flex items-center justify-center gap-3 md:gap-6 px-4 overflow-x-auto snap-x no-scrollbar pb-4 pt-4"
         >
           {data.destinations.slice(0, 5).map((dest, index) => (
             <motion.button
               key={dest.id}
-              layout
               onClick={() => setSelectedThumbnail(index)}
               className={`relative overflow-hidden rounded-2xl shadow-2xl transition-all duration-300 ease-out flex-shrink-0 snap-center
                 ${selectedThumbnail === index 
@@ -418,8 +397,7 @@ const Home = () => {
                   : 'w-16 h-16 md:w-24 md:h-24 opacity-70 hover:opacity-100 hover:scale-105 hover:ring-2 hover:ring-white/80'
                 }`}
             >
-              <motion.img
-                layoutId={`thumb-${dest.id}`}
+              <img
                 src={dest.image}
                 alt={dest.name}
                 className="w-full h-full object-cover"

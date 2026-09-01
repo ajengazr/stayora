@@ -20,7 +20,6 @@ const SearchResults = () => {
   const { addToast } = useToast();
   
   const [sortBy, setSortBy] = useState('rating_desc');
-  const [showFilterMenu, setShowFilterMenu] = useState(false);
   const [favorites, setFavorites] = useState([]);
   const [isEditMode, setIsEditMode] = useState(false);
   
@@ -106,7 +105,14 @@ const SearchResults = () => {
 
   const results = useMemo(() => {
     if (!cityData) return [];
-    
+
+    const avgRatingOf = (hotel) => {
+      const hotelLocal = localReviews.filter(r => r.hotelId === hotel.id);
+      const all = [...(hotel.reviews || []), ...hotelLocal];
+      if (all.length === 0) return 0;
+      return all.reduce((sum, r) => sum + r.rating, 0) / all.length;
+    };
+
     return cityData.hotels.map(hotel => ({
       ...hotel,
       cityName: cityData.name,
@@ -116,12 +122,12 @@ const SearchResults = () => {
         case 'name_asc': return a.name.localeCompare(b.name);
         case 'price_asc': return a.price - b.price;
         case 'price_desc': return b.price - a.price;
-        case 'rating_desc': return b.rating - a.rating;
-        case 'rating_asc': return a.rating - b.rating;
+        case 'rating_desc': return avgRatingOf(b) - avgRatingOf(a);
+        case 'rating_asc': return avgRatingOf(a) - avgRatingOf(b);
         default: return 0;
       }
     });
-  }, [cityData, sortBy]);
+  }, [cityData, sortBy, localReviews]);
 
   const handleHotelClick = (id) => {
     navigate(`/hotel/${id}`);

@@ -13,6 +13,20 @@ const Hero = () => {
   
   const [recentSearches, setRecentSearches] = useState([]);
 
+  const getImageForTerm = (term) => {
+    const lowerTerm = term.toLowerCase();
+    // Try to find matching city or hotel
+    const city = data.destinations.find(d => d.name.toLowerCase().includes(lowerTerm));
+    if (city) return city.image;
+    
+    for (const d of data.destinations) {
+      const hotel = d.hotels.find(h => h.name.toLowerCase().includes(lowerTerm));
+      if (hotel) return hotel.image;
+    }
+    
+    return "https://images.unsplash.com/photo-1566073771259-6a8506099945"; // Default fallback
+  };
+
   useEffect(() => {
     const savedSearches = JSON.parse(localStorage.getItem('recentSearches') || '[]');
     // Normalize data: convert strings to objects if necessary
@@ -36,20 +50,6 @@ const Hero = () => {
     if (!dateString) return '';
     const date = new Date(dateString);
     return date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' });
-  };
-
-  const getImageForTerm = (term) => {
-    const lowerTerm = term.toLowerCase();
-    // Try to find matching city or hotel
-    const city = data.destinations.find(d => d.name.toLowerCase().includes(lowerTerm));
-    if (city) return city.image;
-    
-    for (const d of data.destinations) {
-      const hotel = d.hotels.find(h => h.name.toLowerCase().includes(lowerTerm));
-      if (hotel) return hotel.image;
-    }
-    
-    return "https://images.unsplash.com/photo-1566073771259-6a8506099945"; // Default fallback
   };
 
   const handleSearch = (e) => {

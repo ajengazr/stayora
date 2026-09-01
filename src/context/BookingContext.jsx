@@ -1,5 +1,4 @@
-import React, { createContext, useState, useContext, useEffect } from 'react';
-import data from '../json/data.json';
+﻿import React, { createContext, useState, useContext, useEffect } from 'react';
 
 const BookingContext = createContext();
 
@@ -7,66 +6,91 @@ export const useBooking = () => {
   return useContext(BookingContext);
 };
 
+const STORAGE_KEY = 'stayoraRoomStocks';
+
+// Load persisted stocks so a refresh keeps the same availability
+const loadInitialStocks = () => {
+  try {
+    const saved = sessionStorage.getItem(STORAGE_KEY);
+    return saved ? JSON.parse(saved) : {};
+  } catch {
+    return {};
+  }
+};
+
+// Persist the whole stock map whenever it changes
+const persistStocks = (stocks) => {
+  try {
+    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(stocks));
+  } catch {
+    // ignore quota / serialization errors
+  }
+};
+
 export const BookingProvider = ({ children }) => {
-  // Store stock by key: "hotelId-roomType" -> number
-  // Example: "101-Deluxe Room": 3
-  const [roomStocks, setRoomStocks] = useState({});
-  // Initialize from sessionStorage if available to persist refresh
-  const [bookingDraft, setBookingDraft] = useState(() => {
-    try {
-      const saved = sessionStorage.getItem('tempBookingDraft');
-      return saved ? JSON.parse(saved) : null;
-    } catch (e) {
-      return null;
-    }
+  const [roomStocks, setRoomStocks] = useState(() => {
+    const initial = loadInitialStocks();
+    persistStocks(initial);
+    return initial;
   });
 
-  // Initialize stocks with random values if not present
-  // We use data.json to get the list of rooms, but since data.json structure is complex (nested in destinations),
-  // we will initialize strictly when requested or lazily.
-  // However, for a "realistic" feel, let's pre-populate some stocks or generate them on the fly.
-  
+  // Persist on every change so a page refresh keeps availability
+  useEffect(() => {
+    persistStocks(roomStocks);
+  }, [roomStocks]);
+
+  // Initialize stocks with a default value if a given room has none yet.
+  // Called only from event handlers so it never triggers a render-time update.
+  const ensureStock = (hotelId, roomType) => {
+    const key = `${hotelId}-${roomType}`;
+    let current = roomStocks[key];
+    if (current === undefined) {
+      current = 3;
+      setRoomStocks(prev => {
+        if (prev[key] !== undefined) return prev;
+        return { ...prev, [key]: current };
+      });
+    }
+    return current;
+  };
+
   const getStock = (hotelId, roomType) => {
     const key = `${hotelId}-${roomType}`;
-    
-    // If we already have a stock value in state, return it
-    if (roomStocks[key] !== undefined) {
-      return roomStocks[key];
-    }
-    
-    // Otherwise, set initial stock to 1 as requested
-    // and save it to state so it persists during the session
-    const initialStock = 1;
-    setRoomStocks(prev => ({
-      ...prev,
-      [key]: initialStock
-    }));
-    
-    return initialStock;
+    const stored = roomStocks[key];
+    return stored === undefined ? 3 : stored;
   };
 
   const decreaseStock = (hotelId, roomType) => {
     const key = `${hotelId}-${roomType}`;
-    const currentStock = getStock(hotelId, roomType);
-    
-    if (currentStock > 0) {
-      setRoomStocks(prev => ({
-        ...prev,
-        [key]: currentStock - 1
-      }));
-      return true;
-    }
-    return false;
+    const current = roomStocks[key] === undefined ? 3 : roomStocks[key];
+    if (current <= 0) return false;
+    setRoomStocks(prev => ({ ...prev, [key]: current - 1 }));
+    return true;
   };
+
+  const bookingDraftKey = 'tempBookingDraft';
+  const [bookingDraft, setBookingDraft] = useState(() => {
+    try {
+      const saved = sessionStorage.getItem(bookingDraftKey);
+      return saved ? JSON.parse(saved) : null;
+    } catch {
+      return null;
+    }
+  });
 
   const saveBookingDraft = (data) => {
     setBookingDraft(data);
-    sessionStorage.setItem('tempBookingDraft', JSON.stringify(data));
+    try {
+      sessionStorage.setItem(bookingDraftKey, JSON.stringify(data));
+    } catch {
+      // ignore quota / serialization errors
+    }
   };
 
   const value = {
     roomStocks,
     getStock,
+    ensureStock,
     decreaseStock,
     bookingDraft,
     saveBookingDraft

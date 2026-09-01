@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { useBooking } from '../context/BookingContext';
 import { useAuth } from '../context/AuthContext';
 import { ArrowLeft, Calendar, User, CreditCard, AlertCircle, BedDouble } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useToast } from '../context/ToastContext';
 
 const StockStatus = ({ stock }) => {
@@ -266,21 +266,21 @@ const BookingForm = ({ formData, setFormData, onSubmit, isSubmitting, stock }) =
 const BookingPage = () => {
   const location = useLocation();
   const navigate = useNavigate();
-  const { getStock, decreaseStock, saveBookingDraft } = useBooking();
+  const { getStock, decreaseStock, ensureStock, saveBookingDraft } = useBooking();
   const { user } = useAuth();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { addToast } = useToast();
 
   // Initial Data from Navigation
   const { hotel, room } = location.state || {};
-  
+
   // Local State for Form
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
     phone: '',
-    checkInDate: location.state?.checkIn || new Date().toISOString().split('T')[0],
-    checkOutDate: location.state?.checkOut || new Date(Date.now() + 86400000).toISOString().split('T')[0],
+    checkInDate: location.state?.checkIn || '',
+    checkOutDate: location.state?.checkOut || '',
     guests: location.state?.guests || 2
   });
 
@@ -309,7 +309,7 @@ const BookingPage = () => {
         }));
       }
     }
-  }, [formData.checkInDate]);
+  }, [formData.checkInDate, formData.checkOutDate]);
 
   if (!hotel || !room) {
     return (
@@ -330,12 +330,21 @@ const BookingPage = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    // Ensure the user is logged in before allowing a booking
+    if (!user) {
+      addToast('Silakan login terlebih dahulu untuk memesan', 'error');
+      navigate('/login');
+      return;
+    }
+
     setIsSubmitting(true);
 
     // Simulate Network Delay
     await new Promise(resolve => setTimeout(resolve, 1500));
 
-    // Check Stock Logic
+    // Initialize stock entry (if not present) and try to decrease it
+    ensureStock(hotel.id, room.type);
     const success = decreaseStock(hotel.id, room.type);
 
     if (success) {
